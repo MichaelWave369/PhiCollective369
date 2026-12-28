@@ -1,0 +1,50 @@
+name: E0a synthetic canary
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  canary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify candidate integrity
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          m = json.loads(Path('experiments/e0/candidate-integrity.json').read_text())
+          for path, digest in m['files'].items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest() == digest, path
+          print('CANDIDATE_INTEGRITY_MATCH')
+          PY
+      - name: Execute tests
+        run: python -m unittest discover -s tests -v
+      - name: Generate synthetic canary
+        run: python -m phicollective.e0 run --profile canary --output .e0-output
+      - name: Replay and compare to committed receipt
+        run: |
+          python -m phicollective.e0 verify --output .e0-output
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          r = json.loads(Path('experiments/e0/canary-receipt.json').read_text())
+          for name in ('trace', 'summary'):
+              suffix = 'jsonl' if name == 'trace' else 'json'
+              assert hashlib.sha256(Path(f'.e0-output/{name}.{suffix}').read_bytes()).hexdigest() == r[name + '_sha256'], name
+          print('COMMITTED_RECEIPT_MATCH')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e0a-canary-raw
+          path: .e0-output/
+          if-no-files-found: ignore
+          include-hidden-files: true

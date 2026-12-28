@@ -1,0 +1,269 @@
+{
+  "authority": "NONE",
+  "cases": 900,
+  "classification": "SIMULATED",
+  "decisions": 5400,
+  "limitation": "Canary only; pooled counts are descriptive smoke-test totals, not estimates of real-world advantage. Raw stream is reproducible and CI retention is configured.",
+  "oracle": [
+    {
+      "majority_probability": "7/10",
+      "n": 1,
+      "w_quarters": 0
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 1,
+      "w_quarters": 1
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 1,
+      "w_quarters": 2
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 1,
+      "w_quarters": 3
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 1,
+      "w_quarters": 4
+    },
+    {
+      "majority_probability": "98/125",
+      "n": 3,
+      "w_quarters": 0
+    },
+    {
+      "majority_probability": "763/1000",
+      "n": 3,
+      "w_quarters": 1
+    },
+    {
+      "majority_probability": "371/500",
+      "n": 3,
+      "w_quarters": 2
+    },
+    {
+      "majority_probability": "721/1000",
+      "n": 3,
+      "w_quarters": 3
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 3,
+      "w_quarters": 4
+    },
+    {
+      "majority_probability": "20923/25000",
+      "n": 5,
+      "w_quarters": 0
+    },
+    {
+      "majority_probability": "80269/100000",
+      "n": 5,
+      "w_quarters": 1
+    },
+    {
+      "majority_probability": "38423/50000",
+      "n": 5,
+      "w_quarters": 2
+    },
+    {
+      "majority_probability": "73423/100000",
+      "n": 5,
+      "w_quarters": 3
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 5,
+      "w_quarters": 4
+    },
+    {
+      "majority_probability": "218491/250000",
+      "n": 7,
+      "w_quarters": 0
+    },
+    {
+      "majority_probability": "830473/1000000",
+      "n": 7,
+      "w_quarters": 1
+    },
+    {
+      "majority_probability": "393491/500000",
+      "n": 7,
+      "w_quarters": 2
+    },
+    {
+      "majority_probability": "743491/1000000",
+      "n": 7,
+      "w_quarters": 3
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 7,
+      "w_quarters": 4
+    },
+    {
+      "majority_probability": "45059567/50000000",
+      "n": 9,
+      "w_quarters": 0
+    },
+    {
+      "majority_probability": "170178701/200000000",
+      "n": 9,
+      "w_quarters": 1
+    },
+    {
+      "majority_probability": "80059567/100000000",
+      "n": 9,
+      "w_quarters": 2
+    },
+    {
+      "majority_probability": "150059567/200000000",
+      "n": 9,
+      "w_quarters": 3
+    },
+    {
+      "majority_probability": "7/10",
+      "n": 9,
+      "w_quarters": 4
+    }
+  ],
+  "plan": {
+    "authority": "NONE",
+    "cap_rule": "n+2",
+    "cases_per_seed_condition": 2,
+    "classification": "SIMULATED",
+    "copy_unit": 1,
+    "mixture_quarters": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "policies": [
+      "single",
+      "majority",
+      "exposed",
+      "dissent",
+      "matched_witness",
+      "repeated"
+    ],
+    "profile": "canary",
+    "response_unit": 1,
+    "schema": "phicollective.e0a.v1",
+    "seats": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "spec_sha256": "0c5d06fdbed7db3dd6cbc46762d5437337366bc5b50b7686b736cc200e944976",
+    "splits": {
+      "development": [
+        369,
+        636,
+        963
+      ],
+      "holdout": [
+        117,
+        225,
+        441
+      ]
+    },
+    "witness_regimes": [
+      "independent",
+      "null",
+      "shared"
+    ],
+    "witness_unit": 1
+  },
+  "plan_sha256": "533c89d7fad9e3e1ac73e493bc0266f82b5e93c8af6219ab267baedec8fef658",
+  "pooled_descriptive_counts": {
+    "dissent": {
+      "abstain": 112,
+      "correct": 590,
+      "correct_minority_overwritten": 0,
+      "correct_minority_present": 47,
+      "failed": 0,
+      "offered": 900,
+      "recovered_wrong_majority": 26,
+      "spent_units": 5096,
+      "unused_units": 1204,
+      "wrong": 198,
+      "wrong_majority": 210
+    },
+    "exposed": {
+      "abstain": 0,
+      "correct": 690,
+      "correct_minority_overwritten": 67,
+      "correct_minority_present": 47,
+      "failed": 0,
+      "offered": 900,
+      "recovered_wrong_majority": 0,
+      "spent_units": 4957,
+      "unused_units": 1343,
+      "wrong": 210,
+      "wrong_majority": 210
+    },
+    "majority": {
+      "abstain": 0,
+      "correct": 690,
+      "correct_minority_overwritten": 0,
+      "correct_minority_present": 47,
+      "failed": 0,
+      "offered": 900,
+      "recovered_wrong_majority": 0,
+      "spent_units": 4500,
+      "unused_units": 1800,
+      "wrong": 210,
+      "wrong_majority": 210
+    },
+    "matched_witness": {
+      "abstain": 278,
+      "correct": 478,
+      "correct_minority_overwritten": 0,
+      "correct_minority_present": 47,
+      "failed": 0,
+      "offered": 900,
+      "recovered_wrong_majority": 88,
+      "spent_units": 6300,
+      "unused_units": 0,
+      "wrong": 144,
+      "wrong_majority": 210
+    },
+    "repeated": {
+      "abstain": 278,
+      "correct": 478,
+      "correct_minority_overwritten": 0,
+      "correct_minority_present": 41,
+      "failed": 0,
+      "offered": 900,
+      "recovered_wrong_majority": 79,
+      "spent_units": 6300,
+      "unused_units": 0,
+      "wrong": 144,
+      "wrong_majority": 203
+    },
+    "single": {
+      "abstain": 0,
+      "correct": 636,
+      "correct_minority_overwritten": 0,
+      "correct_minority_present": 0,
+      "failed": 0,
+      "offered": 900,
+      "recovered_wrong_majority": 0,
+      "spent_units": 900,
+      "unused_units": 5400,
+      "wrong": 264,
+      "wrong_majority": 264
+    }
+  },
+  "schema": "phicollective.e0a.v1",
+  "summary_sha256": "40c0845e1343e6bc445bf27cfe6a14d1628a96318871d6a4a0e84d643b00d19f",
+  "trace_sha256": "99faf0d4ddbab5c2a7affe6c0c349402031c60ac7881c20feeda64ebe72779a6"
+}

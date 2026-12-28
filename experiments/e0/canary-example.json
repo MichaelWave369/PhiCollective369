@@ -1,0 +1,460 @@
+{
+  "body": {
+    "case": {
+      "attempts": [
+        0,
+        1,
+        0
+      ],
+      "case_id": "9a0618dc49f77e603a240271c19cd026",
+      "n": 3,
+      "seats": [
+        0,
+        1,
+        1
+      ],
+      "seed": 369,
+      "shared_event": false,
+      "split": "development",
+      "truth": 0,
+      "w": 0,
+      "witness_regime": "independent",
+      "witnesses": [
+        0,
+        0
+      ]
+    },
+    "decisions": [
+      {
+        "budget": 5,
+        "correct_minority_overwritten": 0,
+        "correct_minority_present": false,
+        "decision": 0,
+        "dissent": [],
+        "events": [
+          [
+            "query",
+            "seat",
+            0,
+            0,
+            1
+          ],
+          [
+            "freeze",
+            [
+              0
+            ],
+            1
+          ],
+          [
+            "seal",
+            0,
+            "single",
+            1
+          ]
+        ],
+        "initial": [
+          0
+        ],
+        "outcome": "correct",
+        "policy": "single",
+        "reason": "single",
+        "recovered_wrong_majority": false,
+        "revisions": [],
+        "spent": 1,
+        "stage": "SEALED",
+        "wrong_majority": false
+      },
+      {
+        "budget": 5,
+        "correct_minority_overwritten": 0,
+        "correct_minority_present": true,
+        "decision": 1,
+        "dissent": [
+          {
+            "disposition": "retained",
+            "index": 0,
+            "initial": 0
+          }
+        ],
+        "events": [
+          [
+            "query",
+            "seat",
+            0,
+            0,
+            1
+          ],
+          [
+            "query",
+            "seat",
+            1,
+            1,
+            2
+          ],
+          [
+            "query",
+            "seat",
+            2,
+            1,
+            3
+          ],
+          [
+            "freeze",
+            [
+              0,
+              1,
+              1
+            ],
+            3
+          ],
+          [
+            "seal",
+            1,
+            "majority",
+            3
+          ]
+        ],
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "outcome": "wrong",
+        "policy": "majority",
+        "reason": "majority",
+        "recovered_wrong_majority": false,
+        "revisions": [],
+        "spent": 3,
+        "stage": "SEALED",
+        "wrong_majority": true
+      },
+      {
+        "budget": 5,
+        "correct_minority_overwritten": 1,
+        "correct_minority_present": true,
+        "decision": 1,
+        "dissent": [
+          {
+            "disposition": "copied",
+            "index": 0,
+            "initial": 0
+          }
+        ],
+        "events": [
+          [
+            "query",
+            "seat",
+            0,
+            0,
+            1
+          ],
+          [
+            "query",
+            "seat",
+            1,
+            1,
+            2
+          ],
+          [
+            "query",
+            "seat",
+            2,
+            1,
+            3
+          ],
+          [
+            "freeze",
+            [
+              0,
+              1,
+              1
+            ],
+            3
+          ],
+          [
+            "peer_snapshot",
+            3
+          ],
+          [
+            "copy",
+            0,
+            1,
+            4
+          ],
+          [
+            "seal",
+            1,
+            "exposed_copy",
+            4
+          ]
+        ],
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "outcome": "wrong",
+        "policy": "exposed",
+        "reason": "exposed_copy",
+        "recovered_wrong_majority": false,
+        "revisions": [
+          [
+            0,
+            1
+          ]
+        ],
+        "spent": 4,
+        "stage": "SEALED",
+        "wrong_majority": true
+      },
+      {
+        "budget": 5,
+        "correct_minority_overwritten": 0,
+        "correct_minority_present": true,
+        "decision": 0,
+        "dissent": [
+          {
+            "disposition": "retained",
+            "index": 0,
+            "initial": 0
+          }
+        ],
+        "events": [
+          [
+            "query",
+            "seat",
+            0,
+            0,
+            1
+          ],
+          [
+            "query",
+            "seat",
+            1,
+            1,
+            2
+          ],
+          [
+            "query",
+            "seat",
+            2,
+            1,
+            3
+          ],
+          [
+            "freeze",
+            [
+              0,
+              1,
+              1
+            ],
+            3
+          ],
+          [
+            "peer_snapshot",
+            3
+          ],
+          [
+            "query",
+            "witness",
+            0,
+            0,
+            4
+          ],
+          [
+            "query",
+            "witness",
+            1,
+            0,
+            5
+          ],
+          [
+            "seal",
+            0,
+            "witness_overrides",
+            5
+          ]
+        ],
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "outcome": "correct",
+        "policy": "dissent",
+        "reason": "witness_overrides",
+        "recovered_wrong_majority": true,
+        "revisions": [],
+        "spent": 5,
+        "stage": "SEALED",
+        "wrong_majority": true
+      },
+      {
+        "budget": 5,
+        "correct_minority_overwritten": 0,
+        "correct_minority_present": true,
+        "decision": 0,
+        "dissent": [
+          {
+            "disposition": "retained",
+            "index": 0,
+            "initial": 0
+          }
+        ],
+        "events": [
+          [
+            "query",
+            "seat",
+            0,
+            0,
+            1
+          ],
+          [
+            "query",
+            "seat",
+            1,
+            1,
+            2
+          ],
+          [
+            "query",
+            "seat",
+            2,
+            1,
+            3
+          ],
+          [
+            "freeze",
+            [
+              0,
+              1,
+              1
+            ],
+            3
+          ],
+          [
+            "peer_snapshot",
+            3
+          ],
+          [
+            "query",
+            "witness",
+            0,
+            0,
+            4
+          ],
+          [
+            "query",
+            "witness",
+            1,
+            0,
+            5
+          ],
+          [
+            "seal",
+            0,
+            "witness_overrides",
+            5
+          ]
+        ],
+        "initial": [
+          0,
+          1,
+          1
+        ],
+        "outcome": "correct",
+        "policy": "matched_witness",
+        "reason": "witness_overrides",
+        "recovered_wrong_majority": true,
+        "revisions": [],
+        "spent": 5,
+        "stage": "SEALED",
+        "wrong_majority": true
+      },
+      {
+        "budget": 5,
+        "correct_minority_overwritten": 0,
+        "correct_minority_present": false,
+        "decision": 0,
+        "dissent": [
+          {
+            "disposition": "retained",
+            "index": 1,
+            "initial": 1
+          }
+        ],
+        "events": [
+          [
+            "query",
+            "attempt",
+            0,
+            0,
+            1
+          ],
+          [
+            "query",
+            "attempt",
+            1,
+            1,
+            2
+          ],
+          [
+            "query",
+            "attempt",
+            2,
+            0,
+            3
+          ],
+          [
+            "freeze",
+            [
+              0,
+              1,
+              0
+            ],
+            3
+          ],
+          [
+            "peer_snapshot",
+            3
+          ],
+          [
+            "query",
+            "witness",
+            0,
+            0,
+            4
+          ],
+          [
+            "query",
+            "witness",
+            1,
+            0,
+            5
+          ],
+          [
+            "seal",
+            0,
+            "witness_agrees",
+            5
+          ]
+        ],
+        "initial": [
+          0,
+          1,
+          0
+        ],
+        "outcome": "correct",
+        "policy": "repeated",
+        "reason": "witness_agrees",
+        "recovered_wrong_majority": false,
+        "revisions": [],
+        "spent": 5,
+        "stage": "SEALED",
+        "wrong_majority": false
+      }
+    ]
+  },
+  "sha256": "8f663094b6fa1962249737ced98fe76fe7bb1e3b0ee008c1ceb7d611865d3ef1"
+}
