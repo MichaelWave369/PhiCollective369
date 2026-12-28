@@ -1,0 +1,23 @@
+{
+  "authority": "NONE",
+  "base_commit": "b6082a70b931c0faafc2e4e9d95dd38e7abbfdf1",
+  "classification": "SIMULATED",
+  "files": {
+    ".github/workflows/e0.yml": "e75525d0cf4b7bd1f230233b3d95384a5eb69110c224ae46161e889b498d0c01",
+    ".gitignore": "4e66f0b828b5228ce64aa34d9bf7f2449858fef9382194492f9487e8d0b2e621",
+    "README.md": "627179d8768dec0d4f80664c1580943de3de410b47bea4e85c28a79ceb828333",
+    "docs/E0a_Build_Receipt.md": "f5707b90fb2d88955b6877f5fd1c6433de1286e828819ac3841b3a3b9798b139",
+    "docs/E0a_Protocol_Freeze.md": "12fcf537763735ccc38e915cef7e23b415d5902e68d9c19a47595d5721da5e7f",
+    "docs/E0a_Wayne_Handoff.md": "b89efc9f49c91f440937f05c41a51fbd3b624ba3b87d2bd65fd0a072d0a07e91",
+    "experiments/e0/canary-example.json": "aa936fe9d9a6c76fb54a81df817971e13555b6374e453c449af027f018b47fc4",
+    "experiments/e0/canary-receipt.json": "90025028124e09758d75e1c913fc5f853f9c7d0dd72b0f8ab506a00bc89869ce",
+    "experiments/e0/local-tests.log": "7e2608a3c66b649e26d512649e0f7978486e2d2dd8ebccddcb9acbf07a05c2b7",
+    "phicollective/__init__.py": "09b9372061b14d7e7c732f39f9e7c99ed7de26ae01b20dc4fc6c9cefb3d84a0f",
+    "phicollective/e0.py": "3dcd887b7c0edf6af667c4a0bffd08aa37d795db160476abefc54fc1ef5edc95",
+    "tests/test_e0.py": "6f54fa2dbcf787d12551c3bbff70d93e7671a9bf4e59718b6da0171e5e01b512"
+  },
+  "schema": "phicollective.e0a.integrity.v1",
+  "spec_sha256": "0c5d06fdbed7db3dd6cbc46762d5437337366bc5b50b7686b736cc200e944976",
+  "summary_sha256": "40c0845e1343e6bc445bf27cfe6a14d1628a96318871d6a4a0e84d643b00d19f",
+  "trace_sha256": "99faf0d4ddbab5c2a7affe6c0c349402031c60ac7881c20feeda64ebe72779a6"
+}
