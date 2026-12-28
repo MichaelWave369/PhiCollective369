@@ -1,0 +1,18 @@
+<section class="homebridge" aria-label="Infinite Home capability preview">
+  <div class="homebridge-inner">
+    <div class="homebridge-heading"><div><strong>ΦInfinite Home <span>/</span> ΦMadaPrime</strong><p>Shared Construct · offline integration candidate</p></div><span class="homebridge-tag">Authority: none</span></div>
+    <div class="homebridge-controls">
+      <label>Home surface<select id="home-room"></select></label>
+      <button id="home-open" class="homebridge-button">Open surface</button>
+      <label>Office review destination<select id="home-desk"></select></label>
+      <button id="home-stage" class="homebridge-button primary">Stage review</button>
+    </div>
+    <div class="homebridge-bottom"><span id="home-status" role="status"></span><div><button id="home-review">View staged review</button><button id="home-read">Inspect packet</button></div></div>
+    <input id="home-packet-file" type="file" accept=".json,application/json" hidden>
+  </div>
+</section>
+<dialog id="home-review-dialog" aria-labelledby="home-review-title">
+  <div class="eyeline"><span class="kicker">Office review · candidate</span><button class="btn small" id="home-review-close">Close</button></div>
+  <h2 id="home-review-title"></h2><p class="minor" id="home-review-context"></p><div class="context" id="home-review-description"></div><p id="home-review-warning" class="minor"></p>
+  <div class="actions"><button id="home-review-download" class="btn primary">Export review packet</button><button id="home-payload-download" class="btn">Export raw checkpoint</button></div>
+</dialog>

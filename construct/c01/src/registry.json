@@ -1,0 +1,27 @@
+{
+  "schema": "phi.home.construct.registry/1",
+  "capability_id": "phi-construct",
+  "owner_authority": "NONE",
+  "readiness": "OFFLINE_CANDIDATE",
+  "runtime_endpoint": null,
+  "surface_kind": "local-preview",
+  "office_surface": {"id":"office-preview","room_id":"05","provisional":true,"label":"ΦMadaPrime Office · Upstairs Den preview"},
+  "surfaces": [
+    {"id":"office-preview","room_id":"05","label":"Office · proposed in Upstairs Den","route":"program","program":"office-handoff-v1"},
+    {"id":"library","room_id":"05","label":"Grand Library / Upstairs Den","route":"program","program":"council"},
+    {"id":"arcade","room_id":"06","label":"Basement Arcade","route":"program","program":"bounce"},
+    {"id":"workshop","room_id":"07","label":"Garage / Workshop","route":"program","program":"relay"},
+    {"id":"forge","room_id":"13","label":"Forge","route":"work","program":null},
+    {"id":"parallax","room_id":"14","label":"Parallax Room","route":"program","program":"between"},
+    {"id":"memory","room_id":"22","label":"Memory Scroll Chamber","route":"program","program":null},
+    {"id":"think-tank","room_id":"35","label":"Big Mountain Think Tank","route":"lab","program":null}
+  ],
+  "review_desks": [
+    {"id":"desk-academy","label":"Desk Academy","purpose":"Practice and transfer review"},
+    {"id":"round-table","label":"Round Table","purpose":"Compare approaches and preserve dissent"},
+    {"id":"dream-desk","label":"Dream Desk","purpose":"Explore and refine ideas"},
+    {"id":"worktree","label":"Worktree review","purpose":"Review a proposed engineering change; no worktree created"}
+  ],
+  "contracts":{"inputs":["phi.program/1","phi.session/1","phi.work/1"],"review":"phi.home.construct.review/1","source_map":"phi.evidence/1"},
+  "permissions":{"provider_calls":false,"filesystem_broker":false,"dispatch":false,"anc_awards":false,"tmc_writes":false,"git_mutations":false,"native_activation":false}
+}
