@@ -1,0 +1,13 @@
+.homebridge{background:#152c26;color:#e6f2e8;border-bottom:1px solid #315649;font-size:14px}
+.homebridge-inner{width:min(1320px,92%);margin:auto;padding:18px 0 13px;display:grid;gap:13px}
+.homebridge-heading,.homebridge-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.homebridge-heading strong{font-size:20px;letter-spacing:-.03em}.homebridge-heading strong span{color:#88b8a6}.homebridge-heading p{font-size:13px;color:#bbd4c9;margin:3px 0 0}
+.homebridge-tag{font:12px var(--mono);color:#bedfc5;border:1px solid #577769;padding:6px 10px;border-radius:20px}
+.homebridge-controls{display:grid;grid-template-columns:minmax(0,1.6fr) auto minmax(0,1.3fr) auto;gap:10px;align-items:end}
+.homebridge-controls label{display:grid;gap:4px;font-size:12px;color:#bed6cd}
+.homebridge-controls select{background:#234035;color:#e6f2e8;border-color:#54796a;min-height:42px;font-size:14px}
+.homebridge-button{border:1px solid #73988a;background:#2b4d40;border-radius:9px;padding:11px 16px;white-space:nowrap;font-weight:600;min-height:42px}
+.homebridge-button.primary{background:#b0e4b6;color:#102b20;border-color:#b0e4b6}
+.homebridge-button:hover{filter:brightness(1.14)}.homebridge-bottom{font-size:12px;color:#bbd4c9}.homebridge-bottom div{display:flex;gap:16px}.homebridge-bottom button{text-decoration:underline;text-underline-offset:3px}
+#home-review-title{margin:12px 0}
+@media(max-width:760px){.homebridge-controls{grid-template-columns:minmax(0,1fr) auto}.homebridge-heading strong{font-size:17px}.homebridge-button{padding:10px;font-size:13px}.homebridge-inner{padding:12px 0}.homebridge-tag{font-size:10px}}

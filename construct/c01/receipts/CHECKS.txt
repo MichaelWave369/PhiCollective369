@@ -1,0 +1,7 @@
+C01 — local checks, 2026-12-27 Pacific
+Controller unit checks passed with in-memory element stand-ins. Four rooms, route order, no premature keys, answers, forks, comparison, experiment, editor, handoff, export names, text escaping.
+Handoffs, conflict, malformed workspaces and all 299 allocation settings passed.
+PASS: JS controller with DOM stand-ins; eight routes, office lesson complete, shared state, immutable staging snapshot, session/work/lab packets, explicit export and import, seven malformed records, oversized file rejection and raw extraction.
+Browser attempt: BLOCKED; /usr/bin/chromium launcher could not find /usr/lib/chromium/chromium (exit 127); no real-browser execution or visual check claimed.
+No native Home or PhiMadaPrime access attempted.
+PASS: deterministic rebuild matches candidate bytes.
